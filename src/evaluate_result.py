@@ -9,7 +9,7 @@ sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
 from src.ddpg.ddpg import DDPGAgent
 from src.env.create_env import make_parking_env
 
-EVAL_EPISODES = 50  # Statistical sample size
+EVAL_EPISODES = 50  # Statistical sample size can increase for better accuracy 
 
 def evaluate_agent(model_path, name):
     print(f"📊 Evaluating {name}...")

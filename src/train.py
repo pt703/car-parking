@@ -4,7 +4,7 @@ from src.ddpg.ddpg import DDPGAgent
 from src.her.buffer import HerReplayBuffer
 from src.env.create_env import make_parking_env
 
-TOTAL_EPISODES = 500  # Set to 2000+ for final high-quality results
+TOTAL_EPISODES = 500  # Set to 2000+ for final high-quality results ideally 5000 for more training time but it would take 20 min 
 BATCH_SIZE = 256
 
 def train_agent(use_her=False):
