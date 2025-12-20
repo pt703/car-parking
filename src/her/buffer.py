@@ -34,7 +34,10 @@ class HerReplayBuffer:
             # 2. HER Experience
             if self.n_sampled_goal > 0:
                 fake_goal = ns['achieved_goal']
-                her_reward = self.env.compute_reward(fake_goal, fake_goal, info)
+                
+                # --- THE FIX IS HERE: use .unwrapped ---
+                # We access the raw environment to calculate the new reward
+                her_reward = self.env.unwrapped.compute_reward(fake_goal, fake_goal, info)
                 
                 her_state = np.concatenate([s['observation'], fake_goal])
                 her_next_state = np.concatenate([ns['observation'], fake_goal])

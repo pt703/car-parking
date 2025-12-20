@@ -43,5 +43,9 @@ def make_parking_env(render_mode=None):
 
     # Create the environment with these settings
     env = gym.make("parking-v0", render_mode=render_mode, config=config)
+    # --- THE FIX ---
+    # Force the video recorder to match the policy frequency (5 FPS)
+    # This makes the video play at "Real Time" speed (1x) instead of Fast Forward (6x)
+    env.metadata["render_fps"] = config["policy_frequency"]
     
     return env

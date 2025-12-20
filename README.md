@@ -8,9 +8,9 @@ readme_content = """
 
 ## How to Run
 1. Install: `pip install -r requirements.txt`
-2. Train: `python src/train.py`
-3. Generate Videos: `python src/record_video.py`
-4. Plot Results: `python src/evaluate_results.py`
+2. Train: `python -m src.train`
+3. Generate Videos: `python -m src.recordvideo`
+4. Plot Results: `python -m src.evaluate_result`
 """
 
 # Dictionary mapping filenames to content
