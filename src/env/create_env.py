@@ -5,8 +5,6 @@ import numpy as np
 def make_parking_env(render_mode=None):
     """
     Creates the Parking environment with a specific configuration.
-    
-    Why use a custom config?
     1. To define the exact observation space (x, y, vx, vy, cos_h, sin_h).
     2. To standardize the reward weights (critical for DDPG stability).
     3. To set the max duration (100 steps is standard for parking).
