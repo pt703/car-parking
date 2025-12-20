@@ -1,8 +1,10 @@
 gymnasium
 highway-env
-stable-baselines3
 shimmy
 moviepy
 matplotlib
 pandas
 tensorboard
+torch
+numpy
+imageio
