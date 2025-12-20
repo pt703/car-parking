@@ -7,6 +7,8 @@ readme_content = """
 - `videos/`: Recorded agent performance.
 
 ## How to Run
+0. git clone https://github.com/pt703/car-parking.git 
+then cd car-parking
 1. Install: `pip install -r requirements.txt`
 2. Train: `python -m src.train`
 3. Generate Videos: `python -m src.recordvideo`
